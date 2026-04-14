@@ -2,7 +2,7 @@
 
 # Hi, I'm David 
 
-### 🚀 Data Scientist | Researcher
+### 🚀 Data Scientist | Quantitative Researcher
 I bridge the gap between complex mathematical frameworks and actionable insights. My expertise ranges from building high-performance predictive pipelines in finance and e-commerce to conducting advanced research in multi-objective optimization for sports.
 
 ---
